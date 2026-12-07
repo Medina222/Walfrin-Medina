@@ -1,0 +1,31 @@
+## Estilo arquitectónico
+Arquitectura por capas (presentación, lógica de negocio, acceso a datos)
+sobre un modelo cliente-servidor web, con frontend y backend separados
+por una API REST.
+
+## Justificación técnica
+- Las reglas de negocio (validar existencia, calcular totales, descontar
+  stock) se concentran en una sola capa y no se duplican en la interfaz.
+- Responde a RNF-04 (navegadores y pantallas) y RNF-06 (modularidad).
+- Principio aplicado: separación de responsabilidades, bajo acoplamiento
+  y alta cohesión.
+
+## Componentes principales
+Interfaz de usuario, API REST, servicios de autenticación, productos,
+inventario y ventas, repositorios, base de datos y copia de respaldo.
+
+## Riesgo / limitación
+Monolito en capas: una falla afecta todo el backend y escalar partes
+por separado es difícil. Mitigación: índices, respaldos periódicos e
+interfaces claras entre servicios.
+
+## Requisitos relacionados
+RF-01 a RF-07, RNF-02, RNF-03, RNF-04, RNF-05, RNF-06
+
+## Diagrama
+[Pegar aquí el enlace de Visual Paradigm o adjuntar la imagen]
+
+## Criterios de aceptación
+- [ ] Diagrama de arquitectura creado en Visual Paradigm Online
+- [ ] Tabla de componentes incluida
+- [ ] Decisión arquitectónica documentada
